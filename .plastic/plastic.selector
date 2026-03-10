@@ -1,0 +1,4 @@
+repository "GoapDemo/GoapDemo@9072343985626@cloud"
+  path "/"
+    br "/main"
+    co "/main"
